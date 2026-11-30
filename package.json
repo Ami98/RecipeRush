@@ -1,0 +1,26 @@
+{
+  "name": "reciperush",
+  "version": "1.0.0",
+  "description": "Recipe application",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ami98/RecipeRush.git"
+  },
+  "author": "Ami Dalwadi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ami98/RecipeRush/issues"
+  },
+  "homepage": "https://github.com/Ami98/RecipeRush#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "sass": "^1.108.2"
+  }
+}
