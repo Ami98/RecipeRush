@@ -1,0 +1,5 @@
+add : npm install --save-dev parcel@latest 
+npx parcel --version   
+npm install sass   
+ to run this folder forst del : .parcel-cache, dist using (Remove-Item -Recurse -Force .parcel-cache, dist )
+ then do : npm init 
