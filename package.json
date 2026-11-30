@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/Ami98/RecipeRush#readme",
   "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
     "parcel": "^2.16.4"
   },
   "dependencies": {
