@@ -38,13 +38,17 @@ const renderSpinner = function (parentEl) {
 
 const showRecipe = async function () {
   try {
-    // // 1. Show spinner immediately
+    // 3 get Recipe ID from url and load according recipe
+    const id = window.location.hash.slice(1);
+    console.log(id);
+    if (!id) return;
+    // 1 loading recipes
+    //  1a. Show spinner immediately
     renderSpinner(recipeContainer);
 
-    // 1 loading recipes
     // 2. Fetch recipe
     const res = await fetch(
-      'https://forkify-api.jonas.io/api/v2/recipes/5ed6604591c37cdc054bc886',
+      `https://forkify-api.jonas.io/api/v2/recipes/${id}`,
       // 'https://forkify-api.jonas.io/api/v2/recipes/664c8f193e7aa067e94e877e',
     );
     const data = await res.json();
@@ -167,4 +171,9 @@ const showRecipe = async function () {
   }
 };
 
-showRecipe();
+// showRecipe();
+
+/* window.addEventListener('hashchange', showRecipe);
+window.addEventListener('load', showRecipe); */
+
+['hashchange', 'load'].forEach(ev => window.addEventListener(ev, showRecipe));
