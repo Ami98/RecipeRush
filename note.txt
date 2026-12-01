@@ -3,3 +3,12 @@ npx parcel --version
 npm install sass   
  to run this folder first del : .parcel-cache, dist using (Remove-Item -Recurse -Force .parcel-cache, dist )
  then do : npm start
+
+ => STEPS : src/js
+  - controll.js :
+    - step 1 : Loading a Recipe from API
+    - step 2: Rendering the Recipes
+
+    npm i core-js regenerator-runtime : to run our application on old browser too.
+    then import using (import 'core-js/stable';
+import 'regenerator-runtime/runtime';) in src/js/controller.
